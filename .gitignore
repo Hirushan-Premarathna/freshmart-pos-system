@@ -1,0 +1,18 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Environment & Deployment Secrets (keep .env.example templates)
+.env
+.env.local
+.env.*.local
+!.env.example
+.vercel/
+
+# Logs & OS Metadata
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

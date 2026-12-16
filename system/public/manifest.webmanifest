@@ -1,0 +1,17 @@
+{
+  "name": "FreshMart Modern Grocery POS",
+  "short_name": "FreshMart POS",
+  "description": "Blazing-fast, offline-reliable modern grocery checkout & store management POS platform",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#059669",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
